@@ -1,0 +1,23 @@
+Periya Samy S
+Python & Django Developer
+
+Contact:
+Email: pms.vignesh55@gmail.com
+Phone: +91-6379799294
+Location: Tamil Nadu, India
+
+Skills:
+- Python
+- Django
+- Full-Stack Web Development
+- Database Management
+- API Development
+
+Experience:
+Python and Django developer with hands-on experience building and deploying live web applications.
+
+Education:
+[Add your education details here]
+
+Projects:
+[Add your project details here]
